@@ -202,7 +202,7 @@ body {
 /* Hero Section */
 .hero {
     background: linear-gradient(135deg, rgba(21, 27, 45, 0.95) 0%, rgba(30, 39, 57, 0.95) 100%), 
-                url('Assets/Images/wallpaper.jpg') center/cover;
+                url('wallpaper.jpg') center/cover;
     padding: 8rem 0;
     text-align: center;
     border-bottom: 1px solid var(--border-color);
@@ -2024,4 +2024,5 @@ body {
     .newsletter-form {
         flex-direction: column;
     }
+
 }
